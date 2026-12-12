@@ -267,6 +267,8 @@ footer a:hover{color:var(--y)}
 .lb button{position:absolute;top:12px;right:18px;color:#fff;font-size:42px;line-height:1}
 
 .mbar{display:none}
+.card .acts .btn.buy{font-size:16.5px;font-weight:900;letter-spacing:1px;font-family:Montserrat,Inter,sans-serif;box-shadow:0 6px 16px rgba(31,184,85,.35)}
+.card .acts .btn.buy:hover{filter:brightness(1.08)}
 .promo{background:var(--y);color:#111;text-align:center;font-size:14px;font-weight:600;padding:9px 14px}
 .promo b{font-weight:900;margin-right:6px}
 .promo a{text-decoration:underline;font-weight:800;margin-left:8px;white-space:nowrap}
@@ -391,7 +393,7 @@ footer a:hover{color:var(--y)}
       <p class="sub">Compre direto da loja oficial: produto original, sem intermediário e com o melhor preço.</p>
       <ul class="checks">
         <li>Kits completos com 2 baterias e maleta</li>
-        <li>Garantia de fábrica e nota fiscal</li>
+        <li>Garantia de fábrica</li>
         <li>Envio rápido para todo o Brasil</li>
       </ul>
       <div class="ctas">
@@ -400,7 +402,7 @@ footer a:hover{color:var(--y)}
       </div>
       <a class="lojista" href="#atacado">É lojista? Veja o preço de atacado →</a>
       <div class="proof">
-        <div><b><span class="stars">★★★★★</span> 4,7</b>nota dos clientes</div>
+        <div><b><span class="stars">★★★★★</span> 4,9</b>nota dos clientes</div>
         <div><b>+2.600</b>avaliações de clientes</div>
         <div><b>+130</b>modelos de ferramentas</div>
       </div>
@@ -492,7 +494,7 @@ footer a:hover{color:var(--y)}
   <div class="wrap">
     <div class="sec-head"><div><span class="eyebrow">Tire suas dúvidas</span><h2 class="h">Perguntas <span>frequentes</span></h2></div></div>
     <div class="faq">
-      <details><summary>Os produtos são originais?</summary><p>Sim. Somos a loja oficial DeWen no Brasil. Todos os produtos são originais, com nota fiscal e garantia de fábrica.</p></details>
+      <details><summary>Os produtos são originais?</summary><p>Sim. Somos a loja oficial DeWen no Brasil. Todos os produtos são originais e têm garantia de fábrica.</p></details>
       <details><summary>Vocês entregam na minha cidade?</summary><p>Entregamos para todo o Brasil. Mande seu CEP no WhatsApp e calculamos o frete na hora.</p></details>
       <details><summary>Como posso pagar?</summary><p>Pix ou cartão de crédito, com opção de parcelamento.</p></details>
       <details><summary>Qual a voltagem?</summary><p>A linha a bateria é bivolt (o carregador funciona em 127V e 220V). As ferramentas com fio têm versão 127V e 220V. É só avisar a sua no atendimento.</p></details>
@@ -574,53 +576,53 @@ const CATS = {
 };
 // [nome, categoria, de, por, pixNota, parcelas, img, link, selo]
 const P = [
- ["Parafusadeira Furadeira 48V Profissional com 2 Baterias","semfio",299.97,149.97,"","","944552-MLA113735805312_072026","parafusadeira-furadeira-48v-profissional-2-baterias-sem-fio-amarelo-dewen/p/MLB70661081","Mais vendido"],
- ["Kit 4 em 1 Brushless 88V · Furadeira, Martelete, Esmerilhadeira e Chave de Impacto","semfio",2300,1150,"","10x R$ 115 sem juros","673617-MLB116486575692_092026","kit-sem-escova-88v-furadeira-esmerilhadeira-martelete-maleta/p/MLB2058127158","Kit completo"],
- ["Chave de Impacto 1/2\" Brushless 450Nm 3250rpm DW-118 · 2 Baterias","semfio",499.97,284.97,"no Pix","","632514-MLA121278533641_112026","p/MLB70650618",""],
- ["Chave de Impacto 88V Brushless 450Nm · 2 Baterias","semfio",610,262.75,"no Pix","","697775-MLA115269537982_082026","p/MLB59278331",""],
- ["Chave de Impacto 650Nm 88V Brushless · 2 Baterias","semfio",386.97,339.97,"","12x R$ 33,26","777627-MLB119520784377_102026","up/MLBU5586223455","Lançamento"],
- ["Chave de Impacto 450Nm 1/2\" 88V · 2 Baterias","semfio",460,214,"","12x R$ 21,18","658334-MLB120121802139_102026","chave-de-impacto-sem-fio-450nm-12-2-bateria-88v-dewen/up/MLBU5682252968",""],
- ["Chave de Impacto Brushless 450Nm 1/2\" com Maleta · 2 Baterias","semfio",680,323,"","6x R$ 53,83 sem juros","661818-MLB119422145201_102026","chave-de-impacto-sem-escova-450nm-12in-2-baterias/up/MLBU3930485518",""],
- ["Chave de Impacto Sem Fio 450Nm 1/2\" com Maleta e Kit","semfio",560,271.60,"","6x R$ 45,27 sem juros","658818-MLB117465454480_102026","chave-de-impacto-sem-fio-450nm-12-dewen/up/MLBU5235460501",""],
- ["Kit Chave de Impacto + Esmerilhadeira à Bateria","semfio",599,509,"","10x R$ 50,90 sem juros","893690-MLA109864622904_042026","kit-chave-de-impacto-esmerilhadeira-lixadeira-bateria/p/MLB68443338",""],
- ["Esmerilhadeira Lixadeira Angular Sem Fio · 2 Baterias","semfio",839.97,290,"","6x R$ 48,33 sem juros","724967-MLB112514003612_062026","up/MLBU4191060568","Black Friday"],
- ["Martelete Rompedor Perfurador Sem Fio · 2 Baterias","semfio",395.97,360.81,"","12x R$ 35,30","691941-MLB118772612929_102026","up/MLBU5360911807",""],
- ["Nível a Laser 16 Linhas Verde 360° 4D Automático","semfio",780,390,"","7x R$ 55,71 sem juros","718367-MLB111668054563_052026","nivel-a-laser-16-linhas-verde-automatico-3604d-dewen/p/MLB2063152873",""],
- ["Soprador de Folhas Turbo 1050W 21V Sem Fio Bivolt","semfio",238,120.97,"","","719419-MLA112318025645_052026","p/MLB70361842","Mais vendido"],
- ["Soprador de Ar Turbo 88V Portátil à Bateria","semfio",280,133,"","4x R$ 33,25 sem juros","823848-MLB119310241313_102026","soprador-de-ar-turbo-88v-portatil-bateria-recarregavel/up/MLBU3932978184",""],
- ["Soprador Profissional 88V 60.000rpm à Bateria","semfio",480,232.80,"","6x R$ 38,80 sem juros","841857-MLB110994487616_052026","soprador-profissional-bateria-60000rpm-88v-dewen/up/MLBU3990690214",""],
- ["Soprador Profissional 88V 60.000rpm · 2 Baterias","semfio",640,320,"","6x R$ 53,33 sem juros","769639-MLB113535629841_062026","soprador-profissional-bateria-2baterias-60000rpm-dewen/up/MLBU3951619351",""],
- ["Roçadeira Cortador de Grama Sem Fio 9000rpm 21V DW141 · 2 Baterias","semfio",480,212.97,"","6x R$ 35,49 sem juros","749756-MLA112150410327_052026","p/MLB70173769",""],
- ["Bateria Recarregável 128V 6.0Ah DEWEN","semfio",250,119,"","4x R$ 29,75 sem juros","788234-MLB115216279865_072026","bateria-recarregavel-128v-15c-60ah-dewen/up/MLBU4474374898",""],
- ["Martelete Rotativo Rompedor 1400W 26mm","eletrica",799.97,303.57,"no Pix","6x R$ 55 sem juros","731891-MLB112030621850_062026","up/MLBU4137118038",""],
- ["Martelete Rotativo Rompedor 1600W SDS Plus 28mm","eletrica",455.97,430.97,"","12x R$ 41,67","890958-MLA119897466971_102026","p/MLB80745079",""],
- ["Martelete Rompedor Demolidor 4950rpm 65J com Maleta 220V","eletrica",2639,2507,"","10x R$ 250,80 sem juros","829955-MLB111177305313_052026","up/MLBU4191067272",""],
- ["Furadeira Base Magnética 2200W Broca Anelar 32mm","eletrica",1994,1891,"","12x R$ 181,78","712895-MLB118772256459_102026","up/MLBU5402686912","Lançamento"],
- ["Serra Policorte 8\" 1250W para Metal","eletrica",799.97,445.97,"","12x R$ 43,13","836795-MLA112818777298_072026","p/MLB74819933","Mais vendido"],
- ["Serra Mármore 1400W 12800rpm · Madeira, Piso, Granito, Cerâmica","eletrica",500,192.97,"","12x R$ 19,10","992259-MLB112030828741_052026","up/MLBU3988373155",""],
- ["Politriz Angular Automotiva 7\" 1300W · 6 Velocidades","eletrica",577.78,251.97,"","12x R$ 24,65","942603-MLA114574986837_072026","p/MLB75483612",""],
- ["Plaina Elétrica 680W 16000rpm Motor Sem Escovas","eletrica",252.97,226.97,"","12x R$ 22,47","961458-MLB117186070084_102026","up/MLBU5402676634","Lançamento"],
- ["Máquina de Solda Inversora MMA/MIG 300A com Visor Digital","solda",899.97,607.19,"","12x R$ 58,72","626495-MLA109451003927_032026","p/MLB67014555","Black Friday"],
- ["Máquina de Solda Inversora MMA 155 IGBT Portátil","solda",313.97,289.97,"","12x R$ 28,37","628636-MLA118114432738_102026","p/MLB80680855",""],
- ["Porta Eletrodo 1000A Profissional","solda",37.97,35.97,"","","767662-MLB117186929046_102026","up/MLBU5567338909",""],
- ["Roçadeira a Gasolina 52cc 4 em 1 Lateral DW-402","gasolina",799.97,524.97,"","12x R$ 50,76","663640-MLB112273543558_062026","up/MLBU4450372487",""],
- ["Motobomba Bomba d'Água a Gasolina 2T 1\" 52cc","gasolina",1639,548,"","10x R$ 54,80 sem juros","791430-MLB111175617043_052026","https://produto.mercadolivre.com.br/MLB-2073461783",""],
- ["Calibrador de Pneus Profissional com Manômetro 230 PSI","manuais",150,75,"","3x R$ 25 sem juros","670080-MLB116648369166_092026","calibrador-de-pneu-profissional-manometro-230-psi16-bar/p/MLB2117807490",""],
- ["Adaptador Serra Tico-Tico para Furadeira e Parafusadeira","manuais",132,52.80,"","","762325-MLB110564664714_052026","adaptador-serra-sabre-para-parafusadeira-corte-e-preciso/p/MLB2082947831",""],
- ["Kit Brocas Escalonadas de Titânio · 3 Peças","manuais",100,50,"","","855667-MLB111175752871_052026","jogo-3-brocas-escalonadas-de-titanio-3-12-4-12-4-20mm/p/MLB2059571421",""],
- ["Jogo de Bits Soquete Canhão para Parafusadeira · 14 Peças","manuais",60,30,"","","833982-MLB111017690527_042026","jogo-bits-soquete-parafusadeira-canhao-chaves-pito-14-pecas/p/MLB2083205227",""],
- ["Lâmina de Serra Circular 4\" 30 Dentes 20mm","manuais",62,29.06,"","","994306-MLB111062546331_042026","lamina-serra-circular-4-30t-20mm/p/MLB2083984096",""],
- ["Grampeador Tapeceiro Profissional 4-8mm","manuais",104,49.56,"","","759830-MLB111017668425_042026","grampeador-tapeceiro-profissional-madeira-4-8mm-200/p/MLB2095399054",""],
- ["Alicate Descascador e Crimpador Automático 8\"","manuais",130,65,"","3x R$ 21,67 sem juros","798949-MLB111063435361_042026","alicate-desencapador-e-crimpador-fios-em-dois-estagios-8-pol/p/MLB2081360767",""],
- ["Alicate Descascador e Cortador de Fios Profissional","manuais",70,35,"","","822771-MLB111017673871_042026","alicate-descascador-de-fio-corte-aco-mola-de-precisao/p/MLB2088890230",""],
- ["Alicate de Pressão Curvo 10\" Cabo Emborrachado","manuais",90,45,"","","936613-MLB110664712344_052026","alicate-de-presso-cabo-emborrachado-curvo-10pol-jld/p/MLB2087849841",""],
- ["Alicate Fixador de Botões de Pressão","manuais",70,35,"","","995093-MLB110105153262_042026","alicate-de-botoes-fixador-prensa-manual-ferramenta-jld/p/MLB2125847332",""],
- ["Jogo de Chaves de Fenda 6 Peças Phillips e Chata","manuais",78.90,63.97,"","3x R$ 21,32 sem juros","863342-MLB110929827423_042026","up/MLBU3988368851",""],
- ["Chave Catraca Andaime Soquete Duplo 19x22mm","manuais",37.97,36.07,"","","746881-MLB117187081004_102026","up/MLBU5614025780",""],
- ["Chave Catraca Andaime Soquete Duplo 24x27mm","manuais",48.97,43.97,"","","627873-MLB117186613358_102026","up/MLBU5614054982",""],
- ["Chave de Vela Cabo T · Kit 3 Peças","manuais",57.97,50.97,"","","917839-MLB117187135410_102026","up/MLBU5567301107",""],
- ["Chave de Vela Cabo T · Kit 5 Peças","manuais",79.97,62.05,"","","975574-MLB117190365472_102026","up/MLBU5614024446",""],
- ["Tesoura Aviação Corte Reto para Chapas e Drywall","manuais",34.97,27.97,"","","750015-MLB118772846995_102026","up/MLBU5614068562",""]
+ ["Parafusadeira Furadeira 48V Profissional com 2 Baterias","semfio",245.98,122.98,"","","944552-MLA113735805312_072026","parafusadeira-furadeira-48v-profissional-2-baterias-sem-fio-amarelo-dewen/p/MLB70661081","Mais vendido"],
+ ["Kit 4 em 1 Brushless 88V · Furadeira, Martelete, Esmerilhadeira e Chave de Impacto","semfio",1886.00,943.00,"","10x R$ 94,30 sem juros","673617-MLB116486575692_092026","kit-sem-escova-88v-furadeira-esmerilhadeira-martelete-maleta/p/MLB2058127158","Kit completo"],
+ ["Chave de Impacto 1/2\" Brushless 450Nm 3250rpm DW-118 · 2 Baterias","semfio",409.98,233.68,"no Pix","","632514-MLA121278533641_112026","p/MLB70650618",""],
+ ["Chave de Impacto 88V Brushless 450Nm · 2 Baterias","semfio",500.20,215.45,"no Pix","","697775-MLA115269537982_082026","p/MLB59278331",""],
+ ["Chave de Impacto 650Nm 88V Brushless · 2 Baterias","semfio",317.32,278.78,"","12x R$ 27,27","777627-MLB119520784377_102026","up/MLBU5586223455","Lançamento"],
+ ["Chave de Impacto 450Nm 1/2\" 88V · 2 Baterias","semfio",377.20,175.48,"","12x R$ 17,37","658334-MLB120121802139_102026","chave-de-impacto-sem-fio-450nm-12-2-bateria-88v-dewen/up/MLBU5682252968",""],
+ ["Chave de Impacto Brushless 450Nm 1/2\" com Maleta · 2 Baterias","semfio",557.60,264.86,"","6x R$ 44,14 sem juros","661818-MLB119422145201_102026","chave-de-impacto-sem-escova-450nm-12in-2-baterias/up/MLBU3930485518",""],
+ ["Chave de Impacto Sem Fio 450Nm 1/2\" com Maleta e Kit","semfio",454.51,222.71,"","6x R$ 37,12 sem juros","658818-MLB117465454480_102026","chave-de-impacto-sem-fio-450nm-12-dewen/up/MLBU5235460501",""],
+ ["Kit Chave de Impacto + Esmerilhadeira à Bateria","semfio",491.18,417.38,"","10x R$ 41,74 sem juros","893690-MLA109864622904_042026","kit-chave-de-impacto-esmerilhadeira-lixadeira-bateria/p/MLB68443338",""],
+ ["Esmerilhadeira Lixadeira Angular Sem Fio · 2 Baterias","semfio",688.78,237.80,"","6x R$ 39,63 sem juros","724967-MLB112514003612_062026","up/MLBU4191060568","Black Friday"],
+ ["Martelete Rompedor Perfurador Sem Fio · 2 Baterias","semfio",324.70,295.86,"","12x R$ 28,95","691941-MLB118772612929_102026","up/MLBU5360911807",""],
+ ["Nível a Laser 16 Linhas Verde 360° 4D Automático","semfio",639.60,319.80,"","7x R$ 45,69 sem juros","718367-MLB111668054563_052026","nivel-a-laser-16-linhas-verde-automatico-3604d-dewen/p/MLB2063152873",""],
+ ["Soprador de Folhas Turbo 1050W 21V Sem Fio Bivolt","semfio",195.16,99.20,"","","719419-MLA112318025645_052026","p/MLB70361842","Mais buscado"],
+ ["Soprador de Ar Turbo 88V Portátil à Bateria","semfio",229.60,109.06,"","4x R$ 27,27 sem juros","823848-MLB119310241313_102026","soprador-de-ar-turbo-88v-portatil-bateria-recarregavel/up/MLBU3932978184",""],
+ ["Soprador Profissional 88V 60.000rpm à Bateria","semfio",393.60,190.90,"","6x R$ 31,82 sem juros","841857-MLB110994487616_052026","soprador-profissional-bateria-60000rpm-88v-dewen/up/MLBU3990690214",""],
+ ["Soprador Profissional 88V 60.000rpm · 2 Baterias","semfio",524.80,262.40,"","6x R$ 43,73 sem juros","769639-MLB113535629841_062026","soprador-profissional-bateria-2baterias-60000rpm-dewen/up/MLBU3951619351",""],
+ ["Roçadeira Cortador de Grama Sem Fio 9000rpm 21V DW141 · 2 Baterias","semfio",393.60,174.64,"","6x R$ 29,11 sem juros","749756-MLA112150410327_052026","p/MLB70173769",""],
+ ["Bateria Recarregável 128V 6.0Ah DEWEN","semfio",205.00,97.58,"","4x R$ 24,39 sem juros","788234-MLB115216279865_072026","bateria-recarregavel-128v-15c-60ah-dewen/up/MLBU4474374898",""],
+ ["Martelete Rotativo Rompedor 1400W 26mm","eletrica",655.98,248.93,"no Pix","6x R$ 41,49 sem juros","731891-MLB112030621850_062026","up/MLBU4137118038",""],
+ ["Martelete Rotativo Rompedor 1600W SDS Plus 28mm","eletrica",373.90,353.40,"","12x R$ 34,17","890958-MLA119897466971_102026","p/MLB80745079",""],
+ ["Martelete Rompedor Demolidor 4950rpm 65J com Maleta 220V","eletrica",2163.98,2055.74,"","10x R$ 205,57 sem juros","829955-MLB111177305313_052026","up/MLBU4191067272",""],
+ ["Furadeira Base Magnética 2200W Broca Anelar 32mm","eletrica",1635.08,1550.62,"","12x R$ 149,06","712895-MLB118772256459_102026","up/MLBU5402686912","Lançamento"],
+ ["Serra Policorte 8\" 1250W para Metal","eletrica",655.98,365.70,"","12x R$ 35,37","836795-MLA112818777298_072026","p/MLB74819933","Mais vendido"],
+ ["Serra Mármore 1400W 12800rpm · Madeira, Piso, Granito, Cerâmica","eletrica",410.00,158.24,"","12x R$ 15,66","992259-MLB112030828741_052026","up/MLBU3988373155",""],
+ ["Politriz Angular Automotiva 7\" 1300W · 6 Velocidades","eletrica",473.78,206.62,"","12x R$ 20,21","942603-MLA114574986837_072026","p/MLB75483612",""],
+ ["Plaina Elétrica 680W 16000rpm Motor Sem Escovas","eletrica",207.44,186.12,"","12x R$ 18,43","961458-MLB117186070084_102026","up/MLBU5402676634","Lançamento"],
+ ["Máquina de Solda Inversora MMA/MIG 300A com Visor Digital","solda",737.98,497.90,"","12x R$ 48,15","626495-MLA109451003927_032026","p/MLB67014555","Black Friday"],
+ ["Máquina de Solda Inversora MMA 155 IGBT Portátil","solda",257.46,237.78,"","12x R$ 23,26","628636-MLA118114432738_102026","p/MLB80680855",""],
+ ["Porta Eletrodo 1000A Profissional","solda",31.14,29.50,"","","767662-MLB117186929046_102026","up/MLBU5567338909",""],
+ ["Roçadeira a Gasolina 52cc 4 em 1 Lateral DW-402","gasolina",655.98,430.48,"","12x R$ 41,62","663640-MLB112273543558_062026","up/MLBU4450372487",""],
+ ["Motobomba Bomba d'Água a Gasolina 2T 1\" 52cc","gasolina",1343.98,449.36,"","10x R$ 44,94 sem juros","791430-MLB111175617043_052026","https://produto.mercadolivre.com.br/MLB-2073461783",""],
+ ["Calibrador de Pneus Profissional com Manômetro 230 PSI","manuais",123.00,61.50,"","3x R$ 20,50 sem juros","670080-MLB116648369166_092026","calibrador-de-pneu-profissional-manometro-230-psi16-bar/p/MLB2117807490",""],
+ ["Adaptador Serra Tico-Tico para Furadeira e Parafusadeira","manuais",108.24,43.30,"","","762325-MLB110564664714_052026","adaptador-serra-sabre-para-parafusadeira-corte-e-preciso/p/MLB2082947831",""],
+ ["Kit Brocas Escalonadas de Titânio · 3 Peças","manuais",82.00,41.00,"","","855667-MLB111175752871_052026","jogo-3-brocas-escalonadas-de-titanio-3-12-4-12-4-20mm/p/MLB2059571421",""],
+ ["Jogo de Bits Soquete Canhão para Parafusadeira · 14 Peças","manuais",49.20,24.60,"","","833982-MLB111017690527_042026","jogo-bits-soquete-parafusadeira-canhao-chaves-pito-14-pecas/p/MLB2083205227",""],
+ ["Lâmina de Serra Circular 4\" 30 Dentes 20mm","manuais",50.84,23.83,"","","994306-MLB111062546331_042026","lamina-serra-circular-4-30t-20mm/p/MLB2083984096",""],
+ ["Grampeador Tapeceiro Profissional 4-8mm","manuais",85.28,40.64,"","","759830-MLB111017668425_042026","grampeador-tapeceiro-profissional-madeira-4-8mm-200/p/MLB2095399054",""],
+ ["Alicate Descascador e Crimpador Automático 8\"","manuais",106.60,53.30,"","3x R$ 17,77 sem juros","798949-MLB111063435361_042026","alicate-desencapador-e-crimpador-fios-em-dois-estagios-8-pol/p/MLB2081360767",""],
+ ["Alicate Descascador e Cortador de Fios Profissional","manuais",57.40,28.70,"","","822771-MLB111017673871_042026","alicate-descascador-de-fio-corte-aco-mola-de-precisao/p/MLB2088890230",""],
+ ["Alicate de Pressão Curvo 10\" Cabo Emborrachado","manuais",73.80,36.90,"","","936613-MLB110664712344_052026","alicate-de-presso-cabo-emborrachado-curvo-10pol-jld/p/MLB2087849841",""],
+ ["Alicate Fixador de Botões de Pressão","manuais",57.40,28.70,"","","995093-MLB110105153262_042026","alicate-de-botoes-fixador-prensa-manual-ferramenta-jld/p/MLB2125847332",""],
+ ["Jogo de Chaves de Fenda 6 Peças Phillips e Chata","manuais",64.70,52.46,"","3x R$ 17,49 sem juros","863342-MLB110929827423_042026","up/MLBU3988368851",""],
+ ["Chave Catraca Andaime Soquete Duplo 19x22mm","manuais",31.14,29.58,"","","746881-MLB117187081004_102026","up/MLBU5614025780",""],
+ ["Chave Catraca Andaime Soquete Duplo 24x27mm","manuais",40.16,36.06,"","","627873-MLB117186613358_102026","up/MLBU5614054982",""],
+ ["Chave de Vela Cabo T · Kit 3 Peças","manuais",47.54,41.80,"","","917839-MLB117187135410_102026","up/MLBU5567301107",""],
+ ["Chave de Vela Cabo T · Kit 5 Peças","manuais",65.58,50.88,"","","975574-MLB117190365472_102026","up/MLBU5614024446",""],
+ ["Tesoura Aviação Corte Reto para Chapas e Drywall","manuais",28.68,22.94,"","","750015-MLB118772846995_102026","up/MLBU5614068562",""]
 ].map((r,i)=>({id:i,n:r[0],c:r[1],de:r[2],por:r[3],pix:r[4],parc:r[5],img:IMG(r[6]),url:r[7].startsWith("http")?r[7]:ML+r[7],selo:r[8],off:Math.round((1-r[3]/r[2])*100)}));
 
 const brl = v => v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
@@ -630,7 +632,7 @@ document.getElementById("yr").textContent=new Date().getFullYear();
 
 
 // vitrine do topo
-const SHOW=[1,0,2];
+const SHOW=[12,1,0];
 document.getElementById("showcase").innerHTML=SHOW.map((i,k)=>{const p=P[i];return `<a class="tile ${k===0?"big":""}" href="${wa(`Olá! Tenho interesse no ${p.n} (${brl(p.por)}). Está disponível?`)}" target="_blank" rel="noopener">${p.off>=3?`<span class="chip">-${p.off}%</span>`:""}<img src="${p.img}" alt="${p.n}" width="450" height="450" ${k===0?'fetchpriority="high"':'loading="lazy"'}><span class="lbl"><span>${p.n.split(" · ")[0].replace(/ com 2 Baterias| Profissional/g,"")}</span><b>${brl(p.por)}</b></span></a>`}).join("");
 // grade do Instagram
 document.getElementById("igGrid").innerHTML=[1,3,12,22,9,29].map(i=>`<a href="${IG}" target="_blank" rel="noopener" aria-label="Ver no Instagram"><img src="${P[i].img}" alt="${P[i].n}" loading="lazy"></a>`).join("");
@@ -661,7 +663,7 @@ function pCard(p){return `
         ${p.parc?`<div class="inst">${p.parc}</div>`:""}
       </div>
       <div class="acts">
-        <a class="btn btn-wa" href="${wa(`Olá! Tenho interesse no produto: ${p.n} (${brl(p.por)}). Está disponível?`)}" target="_blank" rel="noopener"><svg class="ico" style="width:17px;height:17px"><use href="#i-wa"/></svg> Comprar</a>
+        <a class="btn btn-wa buy" href="${wa(`Olá! Tenho interesse no produto: ${p.n} (${brl(p.por)}). Está disponível?`)}" target="_blank" rel="noopener">COMPRAR</a>
         <button class="add ${cart[p.id]?"in":""}" data-id="${p.id}" aria-label="Adicionar ao carrinho" title="Adicionar ao carrinho">${cart[p.id]?"✓":`<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="10" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M13 9.5v4M11 11.5h4"/></svg>`}</button>
       </div>
     </div>
@@ -670,7 +672,7 @@ function render(){
   const L=P.filter(p=>(cat==="all"||p.c===cat)&&(!q||norm(p.n+" "+CATS[p.c].n).includes(q)));
   const el=document.getElementById("grid");
   if(!L.length){el.innerHTML=`<div class="empty">Nenhum produto encontrado. <a href="${wa("Olá! Procuro uma ferramenta que não achei no site: ")}" target="_blank" rel="noopener" style="text-decoration:underline">Pergunte no WhatsApp</a> — podemos ter o que você procura.</div>`;return}
-  el.innerHTML=Object.keys(CATS).map(c=>{const LC=L.filter(p=>p.c===c);if(!LC.length)return "";
+  el.innerHTML=Object.keys(CATS).map(c=>{const LC=L.filter(p=>p.c===c).sort((a,b)=>(b.selo==="Mais buscado")-(a.selo==="Mais buscado"));if(!LC.length)return "";
     return `<div class="grp"><div class="grp-h"><h3>${CATS[c].n}</h3><span class="n">${LC.length} produtos</span></div><div class="grid">${LC.map(pCard).join("")}</div></div>`}).join("");
 }
 document.getElementById("grid").addEventListener("click",e=>{const b=e.target.closest(".add");if(!b)return;const id=+b.dataset.id;cart[id]?delete cart[id]:cart[id]=1;save();render();renderCart();if(cart[id])bump()});
