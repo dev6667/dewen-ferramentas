@@ -672,7 +672,7 @@ const P = [
  ["Kit 4 em 1 Brushless 88V · Furadeira, Martelete, Esmerilhadeira e Chave de Impacto","semfio",1886.00,943.00,"","10x R$ 94,30 sem juros","673617-MLB116486575692_092026","kit-sem-escova-88v-furadeira-esmerilhadeira-martelete-maleta/p/MLB2058127158","Kit completo"],
  ["Chave de Impacto 1/2\" Brushless 450Nm 3250rpm DW-118 · 2 Baterias","semfio",409.98,233.68,"no Pix","","632514-MLA121278533641_112026","p/MLB70650618",""],
  ["Chave de Impacto 88V Brushless 450Nm · 2 Baterias","semfio",500.20,215.45,"no Pix","","697775-MLA115269537982_082026","p/MLB59278331",""],
- ["Chave de Impacto 650Nm 88V Brushless · 2 Baterias","semfio",317.32,278.78,"","12x R$ 27,27","777627-MLB119520784377_102026","up/MLBU5586223455","Lançamento"],
+ ["Chave de Impacto 550Nm 88V Brushless · 2 Baterias","semfio",317.32,278.78,"","12x R$ 27,27","777627-MLB119520784377_102026","up/MLBU5586223455","Lançamento"],
  ["Chave de Impacto 450Nm 1/2\" 88V · 2 Baterias","semfio",377.20,175.48,"","12x R$ 17,37","658334-MLB120121802139_102026","chave-de-impacto-sem-fio-450nm-12-2-bateria-88v-dewen/up/MLBU5682252968",""],
  ["Chave de Impacto Brushless 450Nm 1/2\" com Maleta · 2 Baterias","semfio",557.60,264.86,"","6x R$ 44,14 sem juros","661818-MLB119422145201_102026","chave-de-impacto-sem-escova-450nm-12in-2-baterias/up/MLBU3930485518",""],
  ["Chave de Impacto Sem Fio 450Nm 1/2\" com Maleta e Kit","semfio",454.51,222.71,"","6x R$ 37,12 sem juros","658818-MLB117465454480_102026","chave-de-impacto-sem-fio-450nm-12-dewen/up/MLBU5235460501",""],
@@ -801,7 +801,16 @@ const P = [
   ["Serra Tico-Tico Profissional DW249", "eletrica", 208.26, 188.58, "", "", "MLB80834956", "p/MLB80834956", ""],
   ["Microcultivador Sem Fio 650W DW160", "gasolina", 1148.0, 1057.8, "", "10x R$ 105,78 sem juros", "MLB81590837", "p/MLB81590837", ""],
   ["Furadeira de Bancada 13mm 1/3HP · 5 Velocidades", "eletrica", 554.3, 501.0, "", "", "MLB80834955", "p/MLB80834955", ""],
-  ["Esmerilhadeira Angular 860W 118mm DW207", "eletrica", 184.48, 159.88, "", "", "MLB73836391", "p/MLB73836391", ""]
+  ["Esmerilhadeira Angular 860W 118mm DW207", "eletrica", 184.48, 159.88, "", "", "MLB73836391", "p/MLB73836391", ""],
+  ["Roçadeira Lateral a Gasolina 52cc 2HP DW402", "gasolina", 951.2, 424.42, "", "", "MLB78750206", "p/MLB78750206", ""],
+  ["Martelete Rotativo Rompedor 750W Mandril 26mm", "eletrica", 656.0, 328.0, "", "8x R$ 41,00 sem juros", "MLB4773466085", "https://produto.mercadolivre.com.br/MLB-4773466085-martelete-rotativo-rompedor-750w-mandril-26mm-dewen-_JM", ""],
+  ["Chave de Catraca de Andaime com Soquetes Duplos 17x19 a 24x27mm", "manuais", 246.0, 114.8, "", "", "MLBU5258134993", "up/MLBU5258134993", ""],
+  ["Martelete Perfurador a Bateria 4 Funções com Maleta · 2 Baterias", "semfio", 729.8, 729.8, "", "", "MLBU3921382995", "up/MLBU3921382995", ""],
+  ["Desempenadeira Elétrica 1400W 380mm para Reboco", "eletrica", 340.28, 291.09, "", "", "MLB2120455356", "p/MLB2120455356", ""],
+  ["Kit Ferramentas 4 em 1 Sem Fio 88V DW157 · 2 Baterias", "semfio", 888.88, 690.38, "", "", "MLB81112841", "p/MLB81112841", ""],
+  ["Chave de Impacto 650Nm 88V Brushless · 2 Baterias", "semfio", 688.8, 334.07, "", "8x R$ 41,76 sem juros", "MLBU5508973483", "up/MLBU5508973483", ""],
+  ["Chave de Impacto Sem Fio 450Nm 1/2\" 4.0Ah · 2 Baterias", "semfio", 500.2, 242.6, "", "6x R$ 40,43 sem juros", "MLBU3930508814", "up/MLBU3930508814", ""],
+  ["Pistola de Cola Quente 120W", "eletrica", 61.48, 57.38, "", "", "MLB76037710", "p/MLB76037710", ""]
 ].map((r,i)=>{const url=r[7].startsWith("http")?r[7]:ML+r[7];const m=url.match(/(MLBU?)-?(\d+)/);return {id:i,n:r[0],c:r[1],de:r[2],por:r[3],pix:r[4],parc:r[5],img:IMG(r[6]),imgId:r[6],url,ml:m[1]+m[2],selo:r[8],off:Math.round((1-r[3]/r[2])*100)}});
 
 const brl = v => v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});

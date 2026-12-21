@@ -7472,5 +7472,582 @@ window.PD = {
    ]
   ],
   "desc": "Cilindrada: 52cc\nMotor: 2 Tempos\nPotência Máxima:2200W\nVelocidade Máxima: 11500 RPM\nInterface:1\" (2,5 cm)\nTaxa de Fluxo:282,5 ft³/H = 7999,51 L/h\nSução Máxima: 15 m\nElevação Máxima: 30 m\n\nMotor de dois tempos requer mistura de gasolina e óleo especial na proporção 50:1 para bom funcionamento e durabilidade do equipamento."
+ },
+ "MLB78750206": {
+  "g": 11,
+  "feat": [
+   "Motor 2 tempos com 52 cc e 2 hp de potência que mantém a velocidade de 7500 r/min sob carga contínua de trabalho.",
+   "Tanque de 1.2 L que viabiliza longos períodos de operação em áreas extensas sem a necessidade de reabastecimento.",
+   "Haste de liga de alumínio com 160 cm de comprimento e 26 mm de diâmetro que estende o alcance em terrenos irregulares.",
+   "Estrutura desmontável em 3 partes que permite o armazenamento em espaços reduzidos e o transporte em veículos compactos.",
+   "Proporção de mistura de 25:1 de combustível que assegura a lubrificação constante das peças internas do motor."
+  ],
+  "specs": [
+   [
+    "Marca",
+    "DeWEN"
+   ],
+   [
+    "Modelo",
+    "DW402"
+   ],
+   [
+    "Tempos do motor",
+    "2"
+   ],
+   [
+    "Cilindrada",
+    "52 cc"
+   ],
+   [
+    "Potência do motor",
+    "2 hp"
+   ],
+   [
+    "Capacidade do tanque de combustível",
+    "1,2 L"
+   ],
+   [
+    "Capacidade do tanque de óleo",
+    "20 mL"
+   ]
+  ],
+  "desc": "Cilindrada:52cc\nPotência:1450W=2 CV\nMotor:2 Tempos\nAlimentação:Gasolina\nVelocidade Máxima: 7500 r/min\nHaste de Trabalho: Liga de Alumínio, 160cm, Ø26mm\n\n!!!Proporção de mistura: Use a proporção 25:1\n\nPotência e Durabilidade: Motor de 2 tempos com 52cc e 2,0 CV de potência, projetado para resistir a altas temperaturas e uso contínuo, sem paradas inesperadas.\n\nOperação Confortável: Haste de trabalho em liga de alumínio de 160cm, leve e resistente, com alças duplas ergonômicas para reduzir o cansaço durante longas jornadas.\n\nEficiência e Autonomia: Tanque de combustível de grande capacidade, permitindo trabalho prolongado sem reabastecimentos frequentes, perfeito para áreas remotas.\n\nSegurança: Proteção contra detritos que desvia a sujeira e evita acidentes, garantindo a segurança do operador.\n\nDesign Inteligente: Sistema de dissipação de calor eficiente, mantendo o motor em temperatura ideal e prolongando sua vida útil."
+ },
+ "MLB4773466085": {
+  "g": 9,
+  "feat": [],
+  "specs": [
+   [
+    "Tipo de alimentação",
+    "Elétrico"
+   ],
+   [
+    "É sem fio",
+    "Não"
+   ],
+   [
+    "Sistema de encaixe",
+    "Mandril 26mm"
+   ],
+   [
+    "Modos de operação",
+    "Rompedor, Rotativo"
+   ],
+   [
+    "Com embreagem de segurança",
+    "Não"
+   ],
+   [
+    "Com posicionamento Vario-lock",
+    "Não"
+   ],
+   [
+    "É sem escovas",
+    "Não"
+   ],
+   [
+    "Marca",
+    "DeWEN"
+   ],
+   [
+    "Linha",
+    "Professional"
+   ],
+   [
+    "Modelo",
+    "DW315"
+   ],
+   [
+    "Velocidade mínima de rotação",
+    "1.250 rpm"
+   ],
+   [
+    "Velocidade máxima de rotação",
+    "4.950 rpm"
+   ],
+   [
+    "Acessórios incluídos",
+    "Broca para Concreto SDS-plus, Cinzél Chato SDS-plus, MALETA PLÁSTICA PARA TRANSPORTE, Ponteiro SDS-Plus"
+   ],
+   [
+    "Inclui acessórios",
+    "Sim"
+   ]
+  ],
+  "desc": "Função: 2 em 1 ( Modo Perfuracão com Martelo / Modo Martelo)\nVoltagem: 127V/220V\nTamanho do Mandril: 26 mm\nVelocidade de Rotação: 4950 RPM\nPotência Nominal: 750W\nEnergia de Impacto: 14 Julios (J)\n\nObras e Reformas Residenciais: Perfuração em paredes para instalação de ar-condicionado, luminárias e prateleiras; remoção de azulejos antigos.\n\nTrabalhos Profissionais: Serviços de eletricistas, encanadores e pedreiros para instalações de tubos, cabos e fixações em estruturas de concreto.\n\nProjetos DIY: Criação de móveis personalizados, instalação de jardins verticais e reparos domésticos que exigem perfuração precisa."
+ },
+ "MLBU5258134993": {
+  "g": 8,
+  "feat": [
+   "Tamanho da chave: 17*19 mm a 24*27 mm",
+   "Chave de aperto fixa.",
+   "Fabricado em aço de alto teor de carbono.",
+   "Tem 27mm de abertura máxima.",
+   "Com desenho ergonômico."
+  ],
+  "specs": [
+   [
+    "Marca",
+    "DeWEN"
+   ],
+   [
+    "Modelo",
+    "DW1738"
+   ],
+   [
+    "Tipo de chave",
+    "Crique"
+   ],
+   [
+    "Cor",
+    "Preto"
+   ],
+   [
+    "Acabamento da chave",
+    "Cromado"
+   ],
+   [
+    "Dimensões da cabeça",
+    "17*19 mm a 24*27 mm"
+   ],
+   [
+    "Tamanho da chave",
+    "17*19 mm a 24*27 mm"
+   ],
+   [
+    "Comprimento",
+    "32 cm"
+   ],
+   [
+    "Largura",
+    "5 cm"
+   ],
+   [
+    "Altura",
+    "3 cm"
+   ],
+   [
+    "Peso",
+    "2 kg"
+   ],
+   [
+    "Tipo de cabeça",
+    "Fixa"
+   ],
+   [
+    "Materiais",
+    "Aço de alto teor de carbono"
+   ],
+   [
+    "Abertura máxima",
+    "27 mm"
+   ],
+   [
+    "Com cabo antiderrapante",
+    "Não"
+   ],
+   [
+    "Com design ergonômico",
+    "Sim"
+   ]
+  ],
+  "desc": "Especificações da chave de dupla ponta: 17 x 19 mm / 19 x 22 mm / 22 x 24 mm / 24 x 27 mm, com estrutura de 12 pontos e 24 dentes, permitindo um encaixe mais firme no parafuso.\n\nO mecanismo de catraca permite a alternância entre os sentidos horário e anti-horário, possibilitando a rápida mudança entre as direções de aperto e afrouxamento.\n\nFabricado em aço de alto carbono, possui alta resistência mecânica, é durável e adequado para trabalhos pesados no dia a dia.\n\nAdequado para montagem de andaimes, manutenção automotiva, instalação de estruturas metálicas e manutenção industrial em geral.\n\nCom ponta afiada e cabo longo que proporciona maior torque, é uma ferramenta indispensável para profissionais."
+ },
+ "MLBU3921382995": {
+  "g": 7,
+  "feat": [
+   "Voltagem: 127/220V",
+   "Permite 4 funções.",
+   "Gira a uma velocidade mínima de 800rpm e uma velocidade máxima de 1500rpm."
+  ],
+  "specs": [
+   [
+    "Tipo de alimentação",
+    "Bateria"
+   ],
+   [
+    "É sem fio",
+    "Sim"
+   ],
+   [
+    "Modos de operação",
+    "4 Funções"
+   ],
+   [
+    "É sem escovas",
+    "Sim"
+   ],
+   [
+    "Velocidade mínima de rotação",
+    "800 rpm"
+   ],
+   [
+    "Velocidade máxima de rotação",
+    "1.500 rpm"
+   ],
+   [
+    "Acessórios incluídos",
+    "2 baterias, Broca para concreto, Carregador de bateria, Ponteiro para Martelete, Talhadeira para Martelete, maleta de ferramentas"
+   ],
+   [
+    "Inclui acessórios",
+    "Sim"
+   ],
+   [
+    "Inclui carregador",
+    "Sim"
+   ],
+   [
+    "Inclui bateria",
+    "Sim"
+   ],
+   [
+    "Marca",
+    "DeWEN"
+   ],
+   [
+    "Linha",
+    "Professional"
+   ],
+   [
+    "Modelo",
+    "DW111"
+   ],
+   [
+    "Cor",
+    "Amarelo"
+   ],
+   [
+    "Voltagem",
+    "127/220V"
+   ],
+   [
+    "Potência",
+    "800 W"
+   ],
+   [
+    "Frequência",
+    "50HZ/60HZ"
+   ]
+  ],
+  "desc": "Voltagem: 88V (Bateria de Íon-Lítio)\nEnergia de Impacto: 2,5 Joules\nPeso: 5,08 lbs (aproximadamente 2,3 kg)\nMandril: SDS-Plus, sistema sem chave\nFunções: 4 modos de operação (Perfuração / Perfuração com Impacto / Martelamento / Parada de Segurança)\n\n1.Obras e construção civil: perfuração em concreto, tijolos e pedras.\n2.Demolição leve: remoção de azulejos, pisos danificados e entulhos.\n3.Decoração e instalações internas: fixação de armários, quadros e tubulações.\n4.Manutenção e metalurgia: ajustes e serviços em materiais resistentes.\n\nCOMPATIBILIDADE\n- Compatível com baterias Makita.\n- As baterias não são vendidas separadamente."
+ },
+ "MLB2120455356": {
+  "g": 10,
+  "feat": [],
+  "specs": [
+   [
+    "Marca",
+    "DeWEN"
+   ],
+   [
+    "Modelo",
+    "DW327"
+   ],
+   [
+    "Tipo de produto",
+    "Desempenadeira"
+   ]
+  ],
+  "desc": "Eleve o nível das suas obras com a Desempenadeira Elétrica e Misturador DEWEN 5800W, a solução definitiva para quem busca alta produtividade e acabamento profissional em menos tempo. Desenvolvida para profissionais exigentes, esta ferramenta 2 em 1 elimina o esforço excessivo no nivelamento de reboco e na preparação de massas, garantindo um resultado homogêneo e esteticamente superior em cada projeto.\nCom um potente motor de 1400W, você tem o controle total sobre a aplicação, seja no alisamento fino, no lixamento de superfícies ou na mistura de argamassas e tintasgarantindo superfícies lisas e uniformes em menos tempo.\n\n(Especificações Técnicas)\nModelo: DEWEN\nModelo: Desempenadeira ElétricaMisturador de Argamassa(DW227/DW327)\nFrequência: 50-60Hz\nTensão alimentação: 110V / 220V (Escolha sua voltagem correta)\nPotência do motor: 1400W\nVelocidade de Rotação0-850r/min\nDiâmetro do disco: Ø 380 mm\nSistema de fixação: Velcro e encaixe rápido\nFunções: Desempenar, lixar, nivelar e misturar\nAlimentação: Fio elétrico (sem limites de bateria)\nDimensões da caixa: (CxLxA): 40x40x27mm\nPeso bruto:: 5.6kg\nMedição manual, por favor, considere a medida real.\n\n(Itens Inclusos)\n01 Corpo com alças e motor elétrico\n02 Disco de alisamento (plástico)\n02 Discos de lixa para desbaste\n01 Haste misturadora de metal\n01 Chave Allen para fixação\n\nMultifuncional 2 em 1: Reboco  Misturador de cimento.\nNivelamento automático do chassi: 38 cm de diâmetro para ampla cobertura, ideal para serviços em larga escala.\nControle de 6 velocidades se adapta a diferentes cenários de obra (acabamento grosso/acabamento fino/mistura): atinge 5850 RPM para potência robusta e alta eficiência.\nCompatível com diversos discos de esmerilagem, ideal para acabamento rústico, acabamento fino, polimento e limpeza.\nO diâmetro de 381mm do disco permite cobrir grandes áreas rapidamente, enquanto o design ergonômico com alças duplas proporciona conforto e estabilidade durante o manuseio prolongado, reduzindo a fadiga do operador.\n\nA versatilidade é o ponto alto deste equipamento: o sistema de fixação por velcro facilita a troca rápida de acessórios, permitindo transitar entre o desbaste, o acabamento com espuma e o lixamento final com agilidade. Além disso, a função de misturador acoplável transforma a máquina em uma estação de trabalho completa, ideal para homogeneizar soluções com eficiência e sem desperdício de materiais, aumentando sua rentabilidade no canteiro de obras.\nEste kit completo acompanha todos os discos necessários, haste misturadora que e Discos de lixa para desbaste, assegurando que sua ferramenta esteja sempre pronta para o trabalho pesado. Garanta a sua agora e sinta a diferença de uma ferramenta projetada para a excelência na construção civil.\n\n(Sobre nós)"
+ },
+ "MLB81112841": {
+  "g": 10,
+  "feat": [],
+  "specs": [
+   [
+    "Marca",
+    "DeWEN"
+   ],
+   [
+    "Modelo",
+    "DW157"
+   ],
+   [
+    "Quantidade de peças",
+    "4"
+   ],
+   [
+    "Peças incluídas",
+    "Chave de impacto,Esmerilhadeira,Martelete,Parafusadeira"
+   ],
+   [
+    "É kit de fábrica",
+    "Sim"
+   ],
+   [
+    "Inclui estojo",
+    "Sim"
+   ]
+  ],
+  "desc": "KIT MULTIFERRAMENTAS 4 EM 1 88V SEM FIO COM 2 BATERIAS DEWEN\n\nTenha na mão um kit completo para serviços domésticos ou profissionais sem depender de tomadas, extensões ou várias maletas diferentes.\n\nCom o Kit 4 em 1 88V da DeWEN você monta, fura, parafusa, quebra e corta com praticidade, mobilidade e mais produtividade no dia a dia.\n\nCARACTERÍSTICAS PRINCIPAIS\n\n- 4 ferramentas em 1 kit: furadeira/parafusadeira de impacto, chave de impacto, martelete rompedor e esmerilhadeira angular\n- Funciona sem fio: mais liberdade de movimento em obras, reformas e manutenções\n- 2 baterias 10 células: maior autonomia de uso e proteção contra sobrecarga\n- Maleta rígida profissional: transporte fácil e organizado para todos os itens\n- Punho antiderrapante: mais conforto e segurança em uso prolongado\n- Motor sem escovas na chave de impacto: maior potência e durabilidade\n\nFERRAMENTAS INCLUSAS\n\n- Furadeira / Parafusadeira de Impacto: para furar, montar e parafusar com precisão no dia a dia\n- Chave de Impacto: torque bruto para serviços pesados e parafusos emperrados\n- Martelete Rompedor: potência de impacto ideal para concreto, alvenaria e reformas\n- Esmerilhadeira Angular: cortes, desbaste e acabamentos em metal, alvenaria e outros materiais\n\nESPECIFICAÇÕES DE DESTAQUE\n\nEsmerilhadeira Angular DeWEN\n- Diâmetro do disco: 115 mm (4\")\n- Rotação: 9000 rpm\n\nChave de Impacto DeWEN\n- Motor: sem escovas\n- Encaixe: quadrado 1/2\" (12,5 mm)\n- Torque máximo: 450 Nm\n- Velocidade sem carga: 0–3250 rpm\n- Rotação reversível (horário e anti-horário)\n- Iluminação LED integrada\n\nMartelete Hammer Drill DeWEN\n- Velocidade sem carga: 1000 rpm\n- Energia de impacto: 2,5 J\n- Mandril: SDS-Plus (sem chave)\n- Frequência de impacto: 0–4500/min\n- Aplicações: concreto, alvenaria, madeira e metal\n\nParafusadeira / Furadeira de Impacto DeWEN\n- Modos: furadeira, parafusadeira e impacto\n- Mandril metálico: 1/2\" (13 mm)\n- Torque máximo: 35 Nm\n- 25 níveis de torque\n- Velocidade sem carga: 0–350 rpm / 0–1750 rpm\n- Velocidade variável, reversível e com travamento\n- Iluminação LED\n\nCENÁRIOS DE APLICAÇÃO\n\n- Reparos e reformas residenciais: montagem de móveis, instalação de prateleiras e quadros, perfuração em paredes e alvenaria\n- Construção civil: perfuração em concreto e tijolo, cortes e desbastes, fixação de estruturas e instalações em obra\n- Reparos automotivos: apertar e soltar porcas e parafusos, corte e limpeza de peças metálicas\n- Marcenaria e metal: perfurações em madeira, metal e plástico, cortes, remoção de ferrugem e projetos DIY\n- Manutenção profissional externa: ideal para técnicos, instaladores e prestadores de serviço sem acesso fácil à energia elétrica\n\nO QUE VOCÊ RECEBE\n\n- 01 Esmerilhadeira\n- 01 Chave de impacto\n- 01 Martelete Hammer Drill\n- 01 Parafusadeira / Furadeira de impacto\n- 02 Baterias 10C\n- 01 Carregador\n- 01 Maleta profissional de transporte\n- 01 Pacote de acessórios\n\nPOR QUE ESCOLHER ESTE KIT\n\n- Kit completo para diversos tipos de serviço em um único conjunto\n- Mais mobilidade com funcionamento sem fio e 2 baterias\n- Maleta rígida que facilita o transporte e a organização\n- Ideal para quem busca praticidade e performance em reformas, obras e manutenções\n\nAVISO LEGAL\n\n- A duração da bateria depende do uso que se dê ao produto."
+ },
+ "MLBU5508973483": {
+  "g": 7,
+  "feat": [
+   "Voltagem: 127/220V",
+   "Parafusadeira elétrica de impacto.",
+   "Embutir 1/2.",
+   "É sem fio.",
+   "Potência de 650W."
+  ],
+  "specs": [
+   [
+    "Marca",
+    "DeWEN"
+   ],
+   [
+    "Linha",
+    "Profissional"
+   ],
+   [
+    "Modelo",
+    "Dw110"
+   ],
+   [
+    "Tipo de alimentação",
+    "Bateria"
+   ],
+   [
+    "Cor",
+    "Amarelo"
+   ],
+   [
+    "Voltagem",
+    "127/220V"
+   ],
+   [
+    "Tipo de produto",
+    "Chave de impacto"
+   ],
+   [
+    "Tipo de parafusadeira elétrica",
+    "De impacto"
+   ],
+   [
+    "É sem fio",
+    "Sim"
+   ],
+   [
+    "Tamanho do mandril",
+    "12,7 mm"
+   ],
+   [
+    "Encaixe",
+    "1/2"
+   ],
+   [
+    "Tipo de cabeça",
+    "Quadrada fixa"
+   ],
+   [
+    "Torque máximo",
+    "650 Nm"
+   ],
+   [
+    "Velocidade mínima de rotação",
+    "100 rpm"
+   ],
+   [
+    "Velocidade máxima de rotação",
+    "3.300 rpm"
+   ],
+   [
+    "Tipo de bateria",
+    "Íon de lítio"
+   ],
+   [
+    "Acessórios incluídos",
+    "Kit de soquetes"
+   ],
+   [
+    "Com luz LED",
+    "Sim"
+   ],
+   [
+    "Inclui acessórios",
+    "Sim"
+   ],
+   [
+    "Inclui carregador",
+    "Sim"
+   ],
+   [
+    "Inclui bateria",
+    "Sim"
+   ],
+   [
+    "Modelo detalhado",
+    "DW110"
+   ],
+   [
+    "Potência",
+    "650 W"
+   ],
+   [
+    "Frequência",
+    "50HZ/60HZ"
+   ]
+  ],
+  "desc": "Motor: Sem escovas (Brushless)\nTensão da bateria: 88V\nTorque máximo: 650 N.m\nEncaixe: 1/2 polegada (1/2\")\nLuz LED integrada\nSentido: Reversível (giro horário e anti-horário)\nAcessórios inclusos: 3 soquetes longos (19mm,21mm,24mm) + adaptador + carregador + maleta plástica rígida\nFunção: Velocidade variável\nUso: Mecânica automotiva, troca de pneus, montagens industriais, reparos gerais\n\nMotor sem escovas de alto desempenho Maior durabilidade, menos ruído, sem faiscas, maior eficiência energética, vida útil prolongada.\n\nTorque forte de 650 N.m Ideal para soltar e apertar porcas de roda de veículos, trabalho pesado em mecânica.\n\n2 baterias de íon de lítio de 15000mAh Duas baterias de alta capacidade, trabalho contínuo, proteção contra sobrecarga, superaquecimento e curto circuito, carregamento rápido.\n\nEncaixe 1/2\" + Kit de soquetes incluso Vem com 3 soquetes longos (19/21/24mm) + adaptador, pronto para usar na troca de pneus de carros e caminhonetes.\n\nGiro reversível + gatilho de velocidade variável Muda rapidamente entre apertar e soltar, controle de velocidade conforme aperta o gatilho."
+ },
+ "MLBU3930508814": {
+  "g": 12,
+  "feat": [
+   "Voltagem: 127/220V",
+   "Parafusadeira elétrica de impacto.",
+   "Embutir 1/2.",
+   "É sem fio.",
+   "Velocidade de rotação de entre 0rpm e 3300rpm."
+  ],
+  "specs": [
+   [
+    "Marca",
+    "DeWEN"
+   ],
+   [
+    "Linha",
+    "Brushless Profissional"
+   ],
+   [
+    "Modelo",
+    "DW115"
+   ],
+   [
+    "Tipo de alimentação",
+    "Bateria"
+   ],
+   [
+    "Cor",
+    "Amarelo"
+   ],
+   [
+    "Voltagem",
+    "127/220V"
+   ],
+   [
+    "Tipo de produto",
+    "Chave de impacto"
+   ],
+   [
+    "Tipo de parafusadeira elétrica",
+    "De impacto"
+   ],
+   [
+    "É sem fio",
+    "Sim"
+   ],
+   [
+    "Tamanho do mandril",
+    "12,7 mm"
+   ],
+   [
+    "Encaixe",
+    "1/2"
+   ],
+   [
+    "Tipo de cabeça",
+    "hexagonal"
+   ],
+   [
+    "Torque máximo",
+    "450 Nm"
+   ],
+   [
+    "Velocidade mínima de rotação",
+    "0 rpm"
+   ],
+   [
+    "Velocidade máxima de rotação",
+    "3.300 rpm"
+   ],
+   [
+    "Tipo de bateria",
+    "Bateria"
+   ],
+   [
+    "Com luz LED",
+    "Sim"
+   ],
+   [
+    "Modelo detalhado",
+    "Sem escova"
+   ],
+   [
+    "Voltagem da bateria",
+    "88V"
+   ]
+  ],
+  "desc": "CHAVE DE IMPACTO BRUSHLESS 88V DEWEN - 2 BATERIAS - KIT COMPLETO NA MALETA\n\nChave de impacto com motor brushless (sem escova), 2 baterias 88V e kit na maleta. Ideal para apertar e soltar porcas e parafusos em manutenção de carros, motos, montagens e uso profissional.\n\nO QUE VEM NA MALETA\n- 1 chave de impacto DeWEN brushless\n- 2 baterias 88V Li-ion\n- 1 carregador\n- 1 maleta\n- 3 soquetes\n- 2 adaptadores de porca\n- 4 bits\n- Manual e certificado de garantia\n\nCARACTERÍSTICAS\n- Motor brushless (sem escova): mais força, menos aquecimento e sem escova de carvão para trocar\n- Torque de até 450 Nm\n- 2 baterias: enquanto uma trabalha, a outra carrega\n- Leve: cerca de 1,75 kg\n- Carregador bivolt (127/220V)\n\nCOMO USAR\n1. Encaixe a bateria na base até ouvir o clique.\n2. Encaixe o soquete do tamanho da porca.\n3. Escolha o sentido no botão seletor: apertar ou soltar.\n4. Aperte o gatilho aos poucos para começar devagar e não espanar a rosca.\n\nANTES DO PRIMEIRO USO\n- Carregue as duas baterias por completo antes de usar.\n- Use sempre soquetes de impacto do tamanho certo da porca.\n\nESPECIFICAÇÕES\n- Modelo: DW115\n- Bateria: 88V Li-ion 4.0Ah (2 unidades)\n- Motor: brushless (sem escova)\n- Torque máximo: 450 Nm\n- Rotação: 0-3250 rpm\n- Impactos: 0-2600/3100 por minuto\n- Peso: 1,75 kg\n- Carregador: 127/220V\n\nPOR QUE COMPRAR CONOSCO?\n\nAtendimento Qualificado: Nossa equipe está pronta para responder suas dúvidas antes e depois da compra.\n\nAinda tem alguma dúvida? Deixe sua pergunta abaixo, nossa equipe responderá o mais rápido possível."
+ },
+ "MLB76037710": {
+  "g": 6,
+  "feat": [
+   "Quantidade de pistolas: 1.",
+   "A potência de 120 W proporciona o aquecimento constante para fundir bastões de cola com 1.1 cm de diâmetro.",
+   "Compatibilidade com madeira, papel, plástico e tecido para realizar reparos domésticos e trabalhos manuais diversos.",
+   "O suporte integrado mantém a ponta do aplicador elevada sobre a bancada durante o manuseio e pausas no uso.",
+   "Alimentação elétrica contínua que dispensa recargas de bateria e mantém a temperatura operacional estável."
+  ],
+  "specs": [
+   [
+    "Marca",
+    "DeWEN"
+   ],
+   [
+    "Modelo",
+    "pistola de cola quente"
+   ],
+   [
+    "Tipo de produto",
+    "Pistola de cola"
+   ],
+   [
+    "Cor",
+    "Amarelo"
+   ],
+   [
+    "Formato de venda",
+    "Unidade"
+   ],
+   [
+    "Potência máxima",
+    "120 W"
+   ],
+   [
+    "Potência nominal",
+    "120 W"
+   ],
+   [
+    "Tipo de alimentação",
+    "Elétrica"
+   ],
+   [
+    "Frequência",
+    "50 Hz x 60 Hz"
+   ],
+   [
+    "Usos recomendados",
+    "Artesanato, Trabalhos manuais, reparos domésticos"
+   ],
+   [
+    "Superfícies recomendadas",
+    "Madeira, Papel, Plástico, Tecido"
+   ],
+   [
+    "Diâmetro do bastão de cola",
+    "1,1 cm"
+   ],
+   [
+    "Com design ergonômico",
+    "Sim"
+   ],
+   [
+    "Com suporte",
+    "Sim"
+   ]
+  ],
+  "desc": "Potência: 100W\nFrequência: 50Hz / 60Hz\nTamanho da vareta de cola: 11mm\n\nKit Completo para Uso\nAcompanha 10 varetas de cola de alta qualidade, ecológicas, não tóxicas e sem formação de bolhas. Abrir a embalagem e iniciar projetos sem complicações.\n\nVersatilidade para Diversas Aplicações\n1.DIY e Artesanato: ideal para decorações, modelismo, embalagem de presentes e fabricação de bijuterias.\n\n2.Reparos Domésticos: perfeito para consertar móveis, brinquedos, calçados e diversos objetos do lar.\n\n3.Uso Profissional: indicado para embalagens, marcenaria, manutenção de skates e trabalhos de publicidade."
  }
 };
