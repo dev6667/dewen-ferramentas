@@ -7,8 +7,7 @@ window.PD = {
    "Parafusadeira elétrica de impacto.",
    "Embutir 1/2.",
    "É sem fio.",
-   "Potência de 550W.",
-   "Velocidade de rotação de entre 100rpm e 3.3rpm."
+   "Potência de 550W."
   ],
   "specs": [
    [
@@ -62,10 +61,6 @@ window.PD = {
    [
     "Velocidade mínima de rotação",
     "100 rpm"
-   ],
-   [
-    "Velocidade máxima de rotação",
-    "3,3 rpm"
    ],
    [
     "Tipo de bateria",
@@ -1243,7 +1238,7 @@ window.PD = {
    ],
    [
     "Peso",
-    "1,3 kg"
+    "Cerca de 580 g (sem bateria)"
    ],
    [
     "Capacidade da bateria",
@@ -1251,14 +1246,14 @@ window.PD = {
    ],
    [
     "Voltagem da bateria",
-    "88V"
+    "21V (bateria marcada 88V)"
    ],
    [
     "Inclui acessórios",
     "Sim"
    ]
   ],
-  "desc": "MINI SOPRADOR TURBO A BATERIA DEWEN - 88V\n\nSoprador compacto e leve (cerca de 580 g), a bateria, para limpeza rápida\nde poeira, folhas e resíduos.\n\nESPECIFICAÇÕES\n- Bateria: 88V Li-ion (1 bateria)\n- Alimentação: a bateria, sem fio\n- Velocidade ajustável\n\nPARA QUE SERVE\n- Limpar poeira de computadores, teclados e eletrônicos\n- Limpar o interior do carro, painel e bancos\n- Soprar folhas e sujeira em quintal, garagem e calçada\n- Tirar pó em oficinas e bancadas de trabalho\n- Soprar a brasa da churrasqueira\n\nO QUE VEM NA CAIXA\n- 1 soprador\n- 1 bateria 88V\n- 1 carregador\n\nPRIMEIRO USO\n1. Carregue a bateria completamente antes do primeiro uso.\nEla pode vir com pouca carga de fábrica.\n2. Encaixe a bateria até ouvir o clique.\n3. Ligue e ajuste a velocidade.\n\nDURAÇÃO DA BATERIA\nDepende da velocidade usada: na velocidade máxima a bateria dura menos;\nnas velocidades menores dura mais. Para trabalhos longos, recomendamos\nter uma bateria extra.\n\nSE NÃO LIGAR\n- Confira se a bateria está carregada e bem encaixada (até o clique).\n- Recarregue a bateria e tente de novo.\n\nCUIDADOS\n- Não use para secar cabelo, pessoas ou animais.\n- Não aponte para o rosto.\n- O soprador não esquenta o ar."
+  "desc": "MINI SOPRADOR TURBO A BATERIA DEWEN - 88V\n\nSoprador compacto e leve (cerca de 580 g), a bateria, para limpeza rápida\nde poeira, folhas e resíduos.\n\nESPECIFICAÇÕES\n- Bateria: Li-ion 21V, marcada 88V (1 bateria)\n- Alimentação: a bateria, sem fio\n- Velocidade ajustável\n\nPARA QUE SERVE\n- Limpar poeira de computadores, teclados e eletrônicos\n- Limpar o interior do carro, painel e bancos\n- Soprar folhas e sujeira em quintal, garagem e calçada\n- Tirar pó em oficinas e bancadas de trabalho\n- Soprar a brasa da churrasqueira\n\nO QUE VEM NA CAIXA\n- 1 soprador\n- 1 bateria 88V\n- 1 carregador\n\nPRIMEIRO USO\n1. Carregue a bateria completamente antes do primeiro uso.\nEla pode vir com pouca carga de fábrica.\n2. Encaixe a bateria até ouvir o clique.\n3. Ligue e ajuste a velocidade.\n\nDURAÇÃO DA BATERIA\nDepende da velocidade usada: na velocidade máxima a bateria dura menos;\nnas velocidades menores dura mais. Para trabalhos longos, recomendamos\nter uma bateria extra.\n\nSE NÃO LIGAR\n- Confira se a bateria está carregada e bem encaixada (até o clique).\n- Recarregue a bateria e tente de novo.\n\nCUIDADOS\n- Não use para secar cabelo, pessoas ou animais.\n- Não aponte para o rosto.\n- O soprador não esquenta o ar."
  },
  "MLB70173769": {
   "g": 10,
@@ -1338,9 +1333,8 @@ window.PD = {
  "MLBU3988373155": {
   "g": 7,
   "feat": [
-   "Diâmetro do disco de corte: 10.16 cm",
-   "O diâmetro do disco é de 10.16cm.",
-   "Profundidade máxima de corte: 30cm.",
+   "Diâmetro do disco de corte: 110 mm",
+   "Profundidade máxima de corte: 30 mm.",
    "A largura máxima de corte é de 10.16cm.",
    "Possui disco de diamante."
   ],
@@ -1363,7 +1357,7 @@ window.PD = {
    ],
    [
     "Diâmetro do disco de corte",
-    "10,16 cm"
+    "110 mm"
    ],
    [
     "Peso",
@@ -1379,7 +1373,7 @@ window.PD = {
    ],
    [
     "Profundidade máxima de corte",
-    "30 cm"
+    "30 mm"
    ],
    [
     "Tipo de produto",
@@ -1423,7 +1417,7 @@ window.PD = {
  "MLBU4137118038": {
   "g": 7,
   "feat": [
-   "Permite rompedor e rotativo.",
+   "3 modos: furar, furar com impacto e romper.",
    "Gira a uma velocidade mínima de 1250rpm e uma velocidade máxima de 4950rpm."
   ],
   "specs": [
@@ -1441,7 +1435,7 @@ window.PD = {
    ],
    [
     "Modos de operação",
-    "Rompedor, Rotativo"
+    "Furar, Furar com impacto, Romper"
    ],
    [
     "Com embreagem de segurança",
@@ -1556,7 +1550,7 @@ window.PD = {
    ],
    [
     "Sistema de encaixe",
-    "SDS"
+    "Sextavado"
    ],
    [
     "Força de impacto",
@@ -2998,10 +2992,6 @@ window.PD = {
    [
     "Quantidade de funções",
     "2"
-   ],
-   [
-    "Potência",
-    "2,3 W"
    ],
    [
     "É de mão",
@@ -5375,7 +5365,7 @@ window.PD = {
    "O diâmetro do disco é de 11cm.",
    "Profundidade máxima de corte: 3cm.",
    "Possui disco de diamante.",
-   "A velocidade de rotação é de 12.8rpm."
+   "A velocidade de rotação é de 12.800 rpm."
   ],
   "specs": [
    [
@@ -5428,7 +5418,7 @@ window.PD = {
    ],
    [
     "Velocidade de rotação",
-    "12,8 rpm"
+    "12.800 rpm"
    ],
    [
     "Acessórios incluídos",
@@ -6799,7 +6789,7 @@ window.PD = {
   "feat": [
    "Voltagem: 127/220V.",
    "O mandril de 13 mm permite o uso de brocas e acessórios compatíveis com perfurações em alvenaria, madeira e metal.",
-   "O motor sem escova opera com torque máximo de 40 Nm para fixação firme de parafusos em superfícies densas.",
+   "O motor sem escova opera com torque máximo de 35 Nm para fixação firme de parafusos em superfícies densas.",
    "A variação de velocidade entre 350 rpm e 1750 rpm permite o controle preciso do giro conforme a dureza do material.",
    "O conjunto inclui baterias de íons de lítio, carregador, brocas, soquetes, bits e eixo flexível em estojo rígido."
   ],
@@ -6854,7 +6844,7 @@ window.PD = {
    ],
    [
     "Torque máximo",
-    "40 Nm"
+    "35 Nm"
    ],
    [
     "Velocidade mínima de rotação",
@@ -6883,10 +6873,6 @@ window.PD = {
    [
     "Modelo detalhado",
     "DW145"
-   ],
-   [
-    "Potência",
-    "40 W"
    ],
    [
     "Frequência",
