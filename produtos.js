@@ -2616,7 +2616,7 @@ window.PD = {
    ],
    [
     "Potência",
-    "950 W"
+    "400 W"
    ],
    [
     "Tipo de alimentação",
@@ -5404,7 +5404,7 @@ window.PD = {
    ],
    [
     "Potência",
-    "1,3 W"
+    "1.300 W"
    ],
    [
     "Profundidade máxima de corte",
@@ -7225,7 +7225,7 @@ window.PD = {
     "Sim"
    ]
   ],
-  "desc": "Esmerilhadeira Angular 820W 115mm com Gatilho Traseiro.\n\nA Esmerilhadeira Angular DEWEN é destinada para operações de esmerilhamento e corte, sendo ideal para o desbaste em peças metálicas, acabamentos sobre soldas, remoção de rebarbas de peças fundidas e limpeza de superfícies metálicas.\n\nEspecificações Técnicas:\n- Potência nominal: 860 W\n- Rotação: 11000 RPM\n- Diâmetro do disco: 115 mm (4.1/2\")\n- Voltagem: 220V\n- Frequência: 50Hz/60Hz\n- Mandril: 16 mm\n\nCaracterísticas do Produto:\n- Motor de alta performance projetado para longa vida útil das escovas de carvão.\n- Sistema de entradas de ar aprimorado para resfriamento eficiente e maior durabilidade.\n- Trava para uso contínuo, permitindo operação sem pressionar o gatilho.\n- Design compacto e ergonômico para maior conforto no manuseio.\n- Indicada para cortes e desbastes em metais, aço e ferro.\n\nObservações de uso:\n- Não recomendada para lixar paredes ou trabalhos em tintas.\n- Não recomendada para uso em madeiras devido à alta rotação.\n\nAplicações:\n- Trabalhos em metais, lataria e cutelaria.\n- Operações de esmerilhar e polir.\n\nConteúdo da embalagem:\n- 1 Esmerilhadeira angular\n- 1 Chave de aperto\n- 1 Capa protetora\n- 2 Escovas de carvão extras\n- 2 Discos de corte\n- 1 Alça auxiliar"
+  "desc": "Esmerilhadeira Angular 860W 115mm com Gatilho Traseiro.\n\nA Esmerilhadeira Angular DEWEN é destinada para operações de esmerilhamento e corte, sendo ideal para o desbaste em peças metálicas, acabamentos sobre soldas, remoção de rebarbas de peças fundidas e limpeza de superfícies metálicas.\n\nEspecificações Técnicas:\n- Potência nominal: 860 W\n- Rotação: 11000 RPM\n- Diâmetro do disco: 115 mm (4.1/2\")\n- Voltagem: 220V\n- Frequência: 50Hz/60Hz\n- Mandril: 16 mm\n\nCaracterísticas do Produto:\n- Motor de alta performance projetado para longa vida útil das escovas de carvão.\n- Sistema de entradas de ar aprimorado para resfriamento eficiente e maior durabilidade.\n- Trava para uso contínuo, permitindo operação sem pressionar o gatilho.\n- Design compacto e ergonômico para maior conforto no manuseio.\n- Indicada para cortes e desbastes em metais, aço e ferro.\n\nObservações de uso:\n- Não recomendada para lixar paredes ou trabalhos em tintas.\n- Não recomendada para uso em madeiras devido à alta rotação.\n\nAplicações:\n- Trabalhos em metais, lataria e cutelaria.\n- Operações de esmerilhar e polir.\n\nConteúdo da embalagem:\n- 1 Esmerilhadeira angular\n- 1 Chave de aperto\n- 1 Capa protetora\n- 2 Escovas de carvão extras\n- 2 Discos de corte\n- 1 Alça auxiliar"
  },
  "MLB80834956": {
   "g": 6,

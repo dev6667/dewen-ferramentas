@@ -658,7 +658,6 @@ footer a:hover{color:var(--y)}
 const WA = "551151072545";
 const IG = "https://www.instagram.com/dewenbr/";
 const IMG = id => `img/p/${id}.webp`;
-const ML = "https://www.mercadolivre.com.br/";
 const CATS = {
   semfio:{n:"Linha sem fio", s:"Bateria · Brushless"},
   eletrica:{n:"Elétricas com fio", s:"127V e 220V"},
@@ -688,7 +687,7 @@ const P = [
  ["Bateria Recarregável 128V 6.0Ah DEWEN","semfio",205.00,97.58,"","4x R$ 24,39 sem juros","788234-MLB115216279865_072026","bateria-recarregavel-128v-15c-60ah-dewen/up/MLBU4474374898",""],
  ["Martelete Rotativo Rompedor 1400W 26mm","eletrica",655.98,248.93,"no Pix","6x R$ 41,49 sem juros","731891-MLB112030621850_062026","up/MLBU4137118038",""],
  ["Martelete Rotativo Rompedor 1600W SDS Plus 28mm","eletrica",373.90,353.40,"","12x R$ 34,17","890958-MLA119897466971_102026","p/MLB80745079",""],
- ["Martelete Rompedor Demolidor 4950rpm 65J com Maleta 220V","eletrica",2163.98,2055.74,"","10x R$ 205,57 sem juros","829955-MLB111177305313_052026","up/MLBU4191067272",""],
+ ["Martelete Rompedor Demolidor 4950rpm 65J com Maleta","eletrica",2163.98,2055.74,"","10x R$ 205,57 sem juros","829955-MLB111177305313_052026","up/MLBU4191067272",""],
  ["Furadeira Base Magnética 2200W Broca Anelar 32mm","eletrica",1635.08,1550.62,"","12x R$ 149,06","712895-MLB118772256459_102026","up/MLBU5402686912","Lançamento"],
  ["Serra Policorte 8\" 1250W para Metal","eletrica",655.98,365.70,"","12x R$ 35,37","836795-MLA112818777298_072026","p/MLB74819933","Mais vendido"],
  ["Serra Mármore 1400W 12800rpm · Madeira, Piso, Granito, Cerâmica","eletrica",410.00,158.24,"","12x R$ 15,66","992259-MLB112030828741_052026","up/MLBU3988373155",""],
@@ -727,9 +726,9 @@ const P = [
   ["Tesoura de Poda Elétrica Sem Fio · 2 Baterias", "semfio", 393.6, 190.9, "", "6x R$ 31,82 sem juros", "MLBU3960693379", "up/MLBU3960693379", ""],
   ["Mixer Elétrico Portátil 2 em 1 Recarregável", "semfio", 42.31, 33.6, "", "", "MLB79368653", "p/MLB79368653", ""],
   ["Lima Chata para Afiar Enxada, Foice e Facão com Cabo", "manuais", 39.36, 19.68, "", "", "MLBU5461590189", "up/MLBU5461590189", ""],
-  ["Parafusadeira e Furadeira de Impacto 530W Mandril 13mm", "eletrica", 254.2, 127.1, "", "5x R$ 25,42 sem juros", "MLB6674258728", "https://produto.mercadolivre.com.br/MLB-6674258728-parafusadeira-e-furadeira-de-impacto-mandril-de-13mm-530w-_JM", ""],
+  ["Parafusadeira e Furadeira de Impacto 530W Mandril 13mm", "eletrica", 254.2, 127.1, "", "5x R$ 25,42 sem juros", "MLB6674258728", "MLB6674258728", ""],
   ["Jogo de Soquetes de Impacto Longos 1/2\" · 10 Peças 8-24mm", "manuais", 61.5, 42.62, "", "", "MLBU3988368809", "up/MLBU3988368809", ""],
-  ["Martelete Rotativo Rompedor 980W 26mm", "eletrica", 656.0, 309.96, "", "", "MLB7193180104", "https://produto.mercadolivre.com.br/MLB-7193180104-martelete-rotativo-rompedor-26mm-980w-dewen-_JM", ""],
+  ["Martelete Rotativo Rompedor 980W 26mm", "eletrica", 656.0, 309.96, "", "", "MLB7193180104", "MLB7193180104", ""],
   ["Seladora Manual de Embalagens e Alimentos 30cm", "eletrica", 336.18, 111.33, "", "", "MLB79384914", "p/MLB79384914", ""],
   ["Pistola de Graxa Elétrica Sem Fio 12000 PSI com Luz LED", "semfio", 1148.0, 556.78, "", "10x R$ 55,68 sem juros", "MLBU5525957343", "up/MLBU5525957343", ""],
   ["Morsa de Bancada 4\" com Base Giratória 180°", "manuais", 221.4, 110.7, "", "4x R$ 27,68 sem juros", "MLBU6104365653", "up/MLBU6104365653", ""],
@@ -741,7 +740,7 @@ const P = [
   ["Jogo de Soquetes e Ferramentas com Maleta · 108 Peças", "manuais", 473.96, 221.67, "", "", "MLBU3938203818", "up/MLBU3938203818", ""],
   ["Serra Circular 1500W 185mm com Guia Laser", "eletrica", 606.8, 295.2, "", "", "MLBU6103886325", "up/MLBU6103886325", ""],
   ["Retificadeira Reta 1/4\" 420W 32000rpm", "eletrica", 656.0, 319.8, "", "", "MLBU6129218608", "up/MLBU6129218608", ""],
-  ["Politriz Angular Automotiva 7\" 1800W · 6 Velocidades", "eletrica", 492.0, 237.8, "", "", "MLB4773527899", "https://produto.mercadolivre.com.br/MLB-4773527899-politriz-angular-automotiva-7-polegadas-1800w-6-niveis-de-velocidade-dewen-_JM", ""],
+  ["Politriz Angular Automotiva 7\" 1800W · 6 Velocidades", "eletrica", 492.0, 237.8, "", "", "MLB4773527899", "MLB4773527899", ""],
   ["Chave de Impacto 88V 450Nm Motor Sem Escovas DW134", "semfio", 590.38, 207.57, "", "", "MLB80745096", "p/MLB80745096", ""],
   ["Desempenadeira Elétrica 2 em 1 para Reboco", "eletrica", 738.0, 349.73, "", "", "MLBU4978475562", "up/MLBU4978475562", ""],
   ["Misturador de Tinta e Argamassa 1200W · 6 Velocidades", "eletrica", 524.8, 213.18, "", "", "MLB75343704", "p/MLB75343704", ""],
@@ -797,13 +796,13 @@ const P = [
   ["Jogo de Brocas Multiuso Metal, Concreto e Madeira · 16 Peças", "manuais", 67.22, 41.8, "", "", "MLB2068510020", "p/MLB2068510020", ""],
   ["Vibrador de Concreto 1300W com Mangote 1,2m", "eletrica", 696.98, 217.12, "", "", "MLB79368867", "p/MLB79368867", ""],
   ["Esmerilhadeira Angular 4.1/2\" 115mm DW200", "eletrica", 184.48, 159.88, "", "", "MLB80834958", "p/MLB80834958", ""],
-  ["Esmerilhadeira Angular 820W 115mm Gatilho Traseiro", "eletrica", 184.48, 159.88, "", "", "MLB80834953", "p/MLB80834953", ""],
+  ["Esmerilhadeira Angular 860W 115mm Gatilho Traseiro", "eletrica", 184.48, 159.88, "", "", "MLB80834953", "p/MLB80834953", ""],
   ["Serra Tico-Tico Profissional DW249", "eletrica", 208.26, 188.58, "", "", "MLB80834956", "p/MLB80834956", ""],
   ["Microcultivador Sem Fio 650W DW160", "gasolina", 1148.0, 1057.8, "", "10x R$ 105,78 sem juros", "MLB81590837", "p/MLB81590837", ""],
   ["Furadeira de Bancada 13mm 1/3HP · 5 Velocidades", "eletrica", 554.3, 501.0, "", "", "MLB80834955", "p/MLB80834955", ""],
   ["Esmerilhadeira Angular 860W 118mm DW207", "eletrica", 184.48, 159.88, "", "", "MLB73836391", "p/MLB73836391", ""],
   ["Roçadeira Lateral a Gasolina 52cc 2HP DW402", "gasolina", 951.2, 424.42, "", "", "MLB78750206", "p/MLB78750206", ""],
-  ["Martelete Rotativo Rompedor 750W Mandril 26mm", "eletrica", 656.0, 328.0, "", "8x R$ 41,00 sem juros", "MLB4773466085", "https://produto.mercadolivre.com.br/MLB-4773466085-martelete-rotativo-rompedor-750w-mandril-26mm-dewen-_JM", ""],
+  ["Martelete Rotativo Rompedor 750W Mandril 26mm", "eletrica", 656.0, 328.0, "", "8x R$ 41,00 sem juros", "MLB4773466085", "MLB4773466085", ""],
   ["Chave de Catraca de Andaime com Soquetes Duplos 17x19 a 24x27mm", "manuais", 246.0, 114.8, "", "", "MLBU5258134993", "up/MLBU5258134993", ""],
   ["Martelete Perfurador a Bateria 4 Funções com Maleta · 2 Baterias", "semfio", 729.8, 729.8, "", "", "MLBU3921382995", "up/MLBU3921382995", ""],
   ["Desempenadeira Elétrica 1400W 380mm para Reboco", "eletrica", 340.28, 291.09, "", "", "MLB2120455356", "p/MLB2120455356", ""],
@@ -811,7 +810,7 @@ const P = [
   ["Chave de Impacto 650Nm 88V Brushless · 2 Baterias", "semfio", 688.8, 334.07, "", "8x R$ 41,76 sem juros", "MLBU5508973483", "up/MLBU5508973483", ""],
   ["Chave de Impacto Sem Fio 450Nm 1/2\" 4.0Ah · 2 Baterias", "semfio", 500.2, 242.6, "", "6x R$ 40,43 sem juros", "MLBU3930508814", "up/MLBU3930508814", ""],
   ["Pistola de Cola Quente 120W", "eletrica", 61.48, 57.38, "", "", "MLB76037710", "p/MLB76037710", ""]
-].map((r,i)=>{const url=r[7].startsWith("http")?r[7]:ML+r[7];const m=url.match(/(MLBU?)-?(\d+)/);return {id:i,n:r[0],c:r[1],de:r[2],por:r[3],pix:r[4],parc:r[5],img:IMG(r[6]),imgId:r[6],url,ml:m[1]+m[2],selo:r[8],off:Math.round((1-r[3]/r[2])*100)}});
+].map((r,i)=>{const m=r[7].match(/(MLBU?)-?(\d+)/);return {id:i,n:r[0],c:r[1],de:r[2],por:r[3],pix:r[4],parc:r[5],img:IMG(r[6]),imgId:r[6],ml:m[1]+m[2],selo:r[8],off:Math.round((1-r[3]/r[2])*100)}});
 
 const brl = v => v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
 const wa = t => `https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
@@ -827,7 +826,9 @@ document.getElementById("igGrid").innerHTML=[1,3,12,22,9,29].map(i=>`<a href="${
 
 // estado
 let cat="all", q="", sort="rel";
-let cart={}; try{cart=JSON.parse(localStorage.getItem("dewen_cart2")||"{}")}catch(e){}
+// carrinho salvo: só aceita id do catálogo e quantidade inteira de 1 a 999
+const okQ=v=>Number.isInteger(v)&&v>=1&&v<=999;
+let cart={}; try{const o=JSON.parse(localStorage.getItem("dewen_cart2")||"{}");if(o&&typeof o==="object"&&!Array.isArray(o))for(const k of Object.keys(o)){if(/^\d+$/.test(k)&&P[+k]&&okQ(o[k]))cart[+k]=o[k]}}catch(e){cart={}}
 const save=()=>{try{localStorage.setItem("dewen_cart2",JSON.stringify(cart))}catch(e){}};
 
 // categorias
@@ -1002,7 +1003,7 @@ const A=[
 ].map((r,i)=>{const c=r[0].split("|");return{i,codes:c,n:r[1],s:r[2],c:r[3],m:r[4],img:`atacado/${c[0]}.webp?v=2`,ficha:`atacado/ficha/${c[0]}.webp`}});
 
 let mode="varejo", atCat="all", atQ="";
-let atCart={}; try{atCart=JSON.parse(localStorage.getItem("dewen_atacado")||"{}")}catch(e){}
+let atCart={}; try{const o=JSON.parse(localStorage.getItem("dewen_atacado")||"{}");if(o&&typeof o==="object"&&!Array.isArray(o))for(const k of Object.keys(o)){const p=k.split("|");if(p.length===2&&/^\d+$/.test(p[0])&&A[+p[0]]&&A[+p[0]].codes.includes(p[1])&&okQ(o[k]))atCart[k]=o[k]}}catch(e){atCart={}}
 const atSave=()=>{try{localStorage.setItem("dewen_atacado",JSON.stringify(atCart))}catch(e){}};
 document.getElementById("waAtacado").href=wa("Olá! Sou lojista/revendedor e gostaria da tabela de preços de ATACADO da DeWen.");
 const atCatsEl=document.getElementById("atCats");
@@ -1046,7 +1047,7 @@ document.getElementById("atGrid").addEventListener("click",e=>{
   if(e.target.closest(".ph")){lbShow([a.ficha],0);return}
   const qn=card.querySelector(".qn");
   const q=e.target.closest("[data-q]");if(q){let v=+qn.value||0;v=q.dataset.q==="+"?v+a.m:Math.max(1,v-a.m);qn.value=v;return}
-  const add=e.target.closest(".addAt");if(add){const code=card.querySelector(".volt")?.value||a.codes[0];const k=a.i+"|"+code;atCart[k]=(atCart[k]||0)+Math.max(1,+qn.value||a.m);atSave();renderCart();bump();add.textContent="✓ Adicionado";setTimeout(()=>add.textContent="Adicionar ao orçamento",1400)}
+  const add=e.target.closest(".addAt");if(add){const code=card.querySelector(".volt")?.value||a.codes[0];const k=a.i+"|"+code;atCart[k]=Math.min(999,(atCart[k]||0)+Math.max(1,Math.floor(+qn.value)||a.m));atSave();renderCart();bump();add.textContent="✓ Adicionado";setTimeout(()=>add.textContent="Adicionar ao orçamento",1400)}
 });
 lb.addEventListener("click",()=>lb.hidden=true);
 ["fNome","fCnpj","fCidade"].forEach(id=>document.getElementById(id).addEventListener("input",renderCart));
@@ -1180,7 +1181,7 @@ function renderCart(){
   document.getElementById("badge").textContent=n;document.getElementById("mBadge").textContent=n;
   const body=document.getElementById("drBody");
   if(!ids.length){body.innerHTML=`<p style="color:#777;padding:30px 0;text-align:center">Seu carrinho está vazio.<br>Toque no carrinho dos produtos para adicionar.</p>`}
-  else body.innerHTML=ids.map(i=>{const p=P[i];return `<div class="li"><img src="${p.img}" alt=""><div><div class="n">${p.n}</div><div class="qty"><button data-a="-" data-id="${i}">−</button><b>${cart[i]}</b><button data-a="+" data-id="${i}">+</button></div></div><div style="text-align:right"><b>${brl(p.por*cart[i])}</b><br><button class="rm" data-a="x" data-id="${i}">remover</button></div></div>`}).join("");
+  else body.innerHTML=ids.map(i=>{const p=P[i];return `<div class="li"><img src="${p.img}" alt=""><div><div class="n">${esc(p.n)}</div><div class="qty"><button data-a="-" data-id="${i}">−</button><b>${esc(cart[i])}</b><button data-a="+" data-id="${i}">+</button></div></div><div style="text-align:right"><b>${brl(p.por*cart[i])}</b><br><button class="rm" data-a="x" data-id="${i}">remover</button></div></div>`}).join("");
   const tot=ids.reduce((s,i)=>s+P[i].por*cart[i],0);
   document.getElementById("total").textContent=brl(tot);
   document.getElementById("sendCart").textContent="Finalizar pedido no WhatsApp";
@@ -1196,7 +1197,7 @@ function renderAtCart(){
   document.getElementById("badge").textContent=n;document.getElementById("mBadge").textContent=n;
   const body=document.getElementById("drBody");
   body.innerHTML=!n?`<p style="color:#777;padding:30px 0;text-align:center">Seu orçamento está vazio.<br>Escolha os modelos e toque em “Adicionar ao orçamento”.</p>`:
-   ks.map(k=>{const [i,code]=k.split("|");const a=A[+i];const volt=a.codes.length>1?(code===a.codes[0]?" · 110V":" · 220V"):"";return `<div class="li"><img src="${a.img}" alt=""><div><div class="n"><span class="code">${code}</span> ${a.n}${volt}</div><div class="qty"><button data-a="-" data-k="${k}">−</button><b>${atCart[k]} un.</b><button data-a="+" data-k="${k}">+</button></div></div><div><button class="rm" data-a="x" data-k="${k}">remover</button></div></div>`}).join("");
+   ks.map(k=>{const [i,code]=k.split("|");const a=A[+i];const volt=a.codes.length>1?(code===a.codes[0]?" · 110V":" · 220V"):"";return `<div class="li"><img src="${a.img}" alt=""><div><div class="n"><span class="code">${esc(code)}</span> ${esc(a.n)}${volt}</div><div class="qty"><button data-a="-" data-k="${esc(k)}">−</button><b>${esc(atCart[k])} un.</b><button data-a="+" data-k="${esc(k)}">+</button></div></div><div><button class="rm" data-a="x" data-k="${esc(k)}">remover</button></div></div>`}).join("");
   const v=id=>document.getElementById(id).value.trim();
   const msg="Olá! Quero um ORÇAMENTO DE ATACADO DeWen com os valores destes itens:\n\n"+ks.map(k=>{const [i,code]=k.split("|");return `• ${code} – ${A[+i].n}: ${atCart[k]} un.`}).join("\n")+
     `\n\nNome/Empresa: ${v("fNome")}\nCNPJ: ${v("fCnpj")}\nCidade/UF: ${v("fCidade")}`;
@@ -1205,9 +1206,9 @@ function renderAtCart(){
   document.querySelector(".dr-f small").textContent="Preços de atacado sob consulta. A DeWen responde com valores, prazo e frete.";
 }
 document.getElementById("drBody").addEventListener("click",e=>{const b=e.target.closest("button[data-a]");if(!b)return;const a=b.dataset.a;
-  if(mode==="atacado"){const k=b.dataset.k,m=A[+k.split("|")[0]].m;if(a==="+")atCart[k]+=m;if(a==="-")atCart[k]-=m;if(a==="x"||atCart[k]<=0)delete atCart[k];atSave();renderCart();return}
+  if(mode==="atacado"){const k=b.dataset.k,m=A[+k.split("|")[0]].m;if(a==="+")atCart[k]=Math.min(999,atCart[k]+m);if(a==="-")atCart[k]-=m;if(a==="x"||atCart[k]<=0)delete atCart[k];atSave();renderCart();return}
   const id=+b.dataset.id;
-  if(a==="+")cart[id]++;if(a==="-")cart[id]--;if(a==="x"||cart[id]<=0)delete cart[id];save();renderCart();render()});
+  if(a==="+"&&cart[id]<999)cart[id]++;if(a==="-")cart[id]--;if(a==="x"||cart[id]<=0)delete cart[id];save();renderCart();render()});
 render();renderAt();route();renderCart();
 </script>
 </body>
